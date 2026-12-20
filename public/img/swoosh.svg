@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F4C5C"/><stop offset="1" stop-color="#0B3A47"/></linearGradient>
+ <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0 H0 V60" fill="none" stroke="#FBF5E6" stroke-opacity=".05" stroke-width="2"/></pattern>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<rect width="1080" height="1920" fill="url(#grid)"/>
+<g opacity=".9">
+ <path d="M-120 1560 L1200 760 L1200 860 L-120 1660 Z" fill="#E36414" opacity=".55"/>
+ <path d="M-120 1680 L1200 880 L1200 910 L-120 1710 Z" fill="#F6AA1C" opacity=".7"/>
+ <path d="M-120 1760 L1200 960 L1200 972 L-120 1772 Z" fill="#FBF5E6" opacity=".35"/>
+</g>
+<g fill="#FBF5E6" opacity=".08" font-family="Georgia, serif" font-size="64">
+ <text x="80" y="300">∑</text><text x="820" y="420">π</text><text x="420" y="640">{ }</text><text x="140" y="980">≈</text><text x="760" y="1240">0x1F</text>
+</g>
+</svg>

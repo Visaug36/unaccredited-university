@@ -1,0 +1,11 @@
+project_id = "unaccredited-university"
+
+# Only the parts of the Supabase CLI config this project relies on.
+[functions.redeem-invite]
+verify_jwt = false
+
+[functions.demo-login]
+verify_jwt = false
+
+[functions.admin-tools]
+verify_jwt = true
