@@ -11,7 +11,7 @@ let currentUserId = null;
 async function showApp(session) {
   if (currentUserId === session.user.id) return;
   currentUserId = session.user.id;
-  root.innerHTML = '<div class="swoosh-page boot-page"><img class="corner-seal" src="/brand/seal-256.webp" alt="Unaccredited University seal"><div class="ring-loader" role="status" aria-label="Loading"></div><p class="boot-note">Loading campus…</p></div>';
+  root.innerHTML = '<div class="swoosh-page boot-page"><img class="corner-seal" src="brand/seal-256.webp" alt="Unaccredited University seal"><div class="ring-loader" role="status" aria-label="Loading"></div><p class="boot-note">Loading campus…</p></div>';
   const next = sessionStorage.getItem('az-next');
   if (next) { sessionStorage.removeItem('az-next'); history.replaceState(null, '', next); }
   appModule = await import('./app.js');

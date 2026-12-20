@@ -106,7 +106,7 @@ export function fixPopup(correction) {
   return modal({
     title: '🔧 Correction by TA Fixwell',
     cls: 'modal-fix',
-    body: `<div class="fix-head">${avatar({ name: 'Tamsin Fixwell', photo: '/img/cast/fixwell.webp', color: '#7FB685', size: 44 })}<div><strong>TA Tamsin Fixwell</strong> · Teaching Assistant<br><small>Quietly correcting the lecture so you learn the real thing</small></div></div>${md(correction)}`,
+    body: `<div class="fix-head">${avatar({ name: 'Tamsin Fixwell', photo: 'img/cast/fixwell.webp', color: '#7FB685', size: 44 })}<div><strong>TA Tamsin Fixwell</strong> · Teaching Assistant<br><small>Quietly correcting the lecture so you learn the real thing</small></div></div>${md(correction)}`,
     buttons: [{ label: 'Thanks, Fixwell 🙏', value: true, primary: true }],
   });
 }

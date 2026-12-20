@@ -87,7 +87,7 @@ function renderShell() {
   const drawerOpen = localStorage.getItem('az-drawer') ? localStorage.getItem('az-drawer') === '1' : !!wide;
   root.innerHTML = `
   <header class="topbar">
-    <a class="tb-brand" href="#/home" aria-label="${esc(SITE.full)} home"><img src="/brand/seal-256.webp" alt="${esc(SITE.full)} seal"><span class="tb-name">${esc(SITE.name)}</span></a>
+    <a class="tb-brand" href="#/home" aria-label="${esc(SITE.full)} home"><img src="brand/seal-256.webp" alt="${esc(SITE.full)} seal"><span class="tb-name">${esc(SITE.name)}</span></a>
     <div class="tb-right">
       <div class="user-menu">
         <button class="user-btn" aria-haspopup="true" aria-expanded="false" title="${esc(profileName(me))} · ${esc(roleLabel(me))}">
@@ -109,7 +109,7 @@ function renderShell() {
       <nav class="breadcrumbs" id="crumbs"></nav>
       <div id="page"></div>
       <footer class="footer">
-        <img class="footer-seal" src="/brand/seal-64.png" alt="${esc(SITE.full)} seal" width="48" height="48">
+        <img class="footer-seal" src="brand/seal-64.png" alt="${esc(SITE.full)} seal" width="48" height="48">
         <div class="accred">${SITE.accreditations.map((a) => `<span class="accred-logo">🏅 ${esc(a)}</span>`).join('')}</div>
         <div>© ${esc(SITE.full)} · ${esc(SITE.slogan)} · a parody university. Every character is fictional; every skill is real.</div>
         <div class="zero-sleep">${esc(SITE.footer)}</div>

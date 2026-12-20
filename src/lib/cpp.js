@@ -4,7 +4,7 @@
 
 let headerText = null;
 async function header() {
-  if (headerText === null) headerText = await (await fetch('/files/uu.h')).text();
+  if (headerText === null) headerText = await (await fetch('files/uu.h')).text();
   return headerText;
 }
 

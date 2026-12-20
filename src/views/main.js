@@ -160,7 +160,7 @@ async function renderFeed() {
 export async function siteHome(page) {
   setCrumbs([['Site home']]);
   page.innerHTML = `
-  <section class="home-hero"><img src="/img/hero.svg" alt="A graduate throwing caps into the sky"><div class="hero-label">${esc(SITE.full)} · ${esc(SITE.slogan)}</div></section>
+  <section class="home-hero"><img src="img/hero.svg" alt="A graduate throwing caps into the sky"><div class="hero-label">${esc(SITE.full)} · ${esc(SITE.slogan)}</div></section>
   <section class="home-intro">
     <h2 class="home-kicker">Your Digital Campus at ${esc(SITE.full)}</h2>
     <p class="home-lead">Access your courses, academic resources, learning activities and university services through one connected digital learning environment. Built at 3 AM, reviewed by your advisor (read ✓✓).</p>

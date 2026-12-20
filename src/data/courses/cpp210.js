@@ -195,7 +195,7 @@ export default {
   modules: [
     // ---------------------------------------------------------------- 1
     module('Setup, compiling and your first program', 'What C++ is, how source code becomes a program, and printing to the screen.', [
-      download('uu.h (download the header)', '/files/uu.h', `The official course header. Put it in the same folder as your main.cpp and add {{#include "uu.h"}} at the top.
+      download('uu.h (download the header)', 'files/uu.h', `The official course header. Put it in the same folder as your main.cpp and add {{#include "uu.h"}} at the top.
 
 Everything lives in {{namespace uu}}, so either write {{uu::announce(...)}} or add {{using namespace uu;}} under the include.
 

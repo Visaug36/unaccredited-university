@@ -61,7 +61,7 @@ export function makeCertificate({ name, course, date, serial, seal }) {
   return c;
 }
 
-const loadSeal = () => new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = '/brand/seal-256.webp'; });
+const loadSeal = () => new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = 'brand/seal-256.webp'; });
 
 export async function downloadCertificate(opts) {
   const canvas = makeCertificate({ ...opts, seal: await loadSeal() });

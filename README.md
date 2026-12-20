@@ -6,10 +6,6 @@
 <p align="center"><b>Fake degree. Real skills.</b><br>
 A gamified, Moodle-style learning platform that parodies a university, where every joke course secretly teaches a real skill.</p>
 
-<p align="center">
-  <a href="DEMO_URL"><b>👀 Try the live demo</b></a> (no sign-up, read-only demo student)
-</p>
-
 > A private version of this platform is used by about 20 real users.
 >
 > **About the look:** this is a portfolio demo. The cartoons (drawn in code, see `scripts/draw-art.mjs`) and the visual style are kept simple on purpose. The point of the project is the functionality.
@@ -50,6 +46,9 @@ When an instructor gets something wrong on purpose, **TA Fixwell** posts a corre
 
 ## Screenshots
 
+Taken from the read-only demo account with fictional demo students.
+
+
 | Login | Dashboard | Course page |
 |---|---|---|
 | ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![Course](docs/screenshots/course.png) |
@@ -66,7 +65,7 @@ When an instructor gets something wrong on purpose, **TA Fixwell** posts a corre
 
 - **Frontend:** Vite + vanilla JavaScript (ES modules), hand-written CSS, no framework
 - **Backend:** Supabase (Auth, Postgres with row-level security, Realtime, Storage, Edge Functions in Deno)
-- **Hosting:** Vercel (static build)
+- **Hosting:** any static host (the build is plain files; the private version runs on Vercel)
 - **Code execution:** Compiler Explorer API for C++; in-browser simulators for RISC-V and the shell
 
 ## Architecture
@@ -79,7 +78,6 @@ flowchart LR
   B -->|admin password reset| F3[Edge Function<br/>admin-tools]
   F1 & F2 & F3 -->|service role| S
   B -->|C++ exercises| G[Compiler Explorer API]
-  V[Vercel] -->|serves static build| B
 ```
 
 - **Course content** lives in `src/data/courses/<slug>.js`, written with small helpers from `src/data/kit.js`. A build step generates a light outline; each full course is loaded only when you open it.
@@ -102,9 +100,9 @@ supabase/
 scripts/             outline builder, SQL generators
 ```
 
-## Run it locally
+## Run it locally (optional)
 
-You need Node 20+ and a free Supabase project.
+There is no hosted copy of this demo; the screenshots above show it running. To run it yourself you need Node 20+ and a free Supabase project.
 
 ```bash
 git clone https://github.com/<you>/unaccredited-university.git
@@ -130,16 +128,6 @@ Set up the database once:
    insert into public.invite_codes (code, role, grants_admin) values ('DEAN-CHANGE-ME', 'faculty', true);
    ```
    Then sign up on the site with that code.
-
-## Deploy
-
-1. Import the repo in Vercel (framework: Vite, build: `npm run build`, output: `dist`).
-2. Add two environment variables: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.
-3. Deploy. Every push to `main` redeploys.
-
-## Live demo
-
-**[DEMO_URL](DEMO_URL)** — press **Try the demo**. You are logged in as Dana Demo, a fictional student. You can open everything, but nothing you do is saved.
 
 ## License
 

@@ -46,7 +46,7 @@ export const SITE = {
 // ---------------------------------------------------------------------
 //  PEOPLE  (key -> character). Avatars live in public/img/cast/<key>.webp
 // ---------------------------------------------------------------------
-const pic = (key) => `/img/cast/${key}.webp`;
+const pic = (key) => `img/cast/${key}.webp`;
 
 export const PEOPLE = {
   dean: {

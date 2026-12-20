@@ -4,8 +4,8 @@ import { supabase, usernameToEmail } from '../lib/supabase.js';
 import { $, toast } from '../lib/util.js';
 import { SITE } from '../data/lore.js';
 
-const SEAL = '/brand/seal-256.webp';
-const SEAL_BIG = '/brand/seal-512.webp';
+const SEAL = 'brand/seal-256.webp';
+const SEAL_BIG = 'brand/seal-512.webp';
 const DISCLAIMER = 'A parody university and a portfolio demo. Every character is fictional and not affiliated with any real university. The art and the look are kept simple on purpose: the point of this demo is the functionality. Never use a real password here.';
 const TAGLINES = ['Fake degree. Real skills.', 'Your campus, now with 99+ notifications', 'Your 8 AM, 5 PM and 7 PM, all in one day', 'Your advisor has read this ✓✓'];
 
