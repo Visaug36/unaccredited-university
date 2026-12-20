@@ -21,7 +21,7 @@ The inside is real. Every course is a full semester of modules, quizzes, labs, a
 | Course | Parody title | What you actually learn |
 |---|---|---|
 | TIME 101 | Time Management, Taught by a Man Who Is Five Minutes Away | Semester planning, time blocking, Eisenhower matrix, spaced repetition, sleep |
-| FIN 101 | Your Wallet's Journey: Personal Finance & Scam Awareness | Budgeting, compound interest, debt, phishing texts, fake jobs, protecting your wallet |
+| FIN 101 | Your Wallet's Journey: Personal Finance & Scam Awareness | Budgeting, compound interest, debt, phishing texts, fake amazing jobs, protecting your wallet |
 | CPP 210 | Segmentation Fault (Core Dumped): Intro to C++ | C++17 from types to classes, pointers, smart pointers, STL (code runs in the browser via Compiler Explorer) |
 | ASM 220 | Assembly Language, as Remembered by a Retired Robot | RISC-V RV32I with a built-in simulator: registers, branches, the stack, syscalls |
 | CS 105 | Terminal Commands for the Overconfident | Navigating, pipes, permissions, sudo, recognising dangerous commands, in a simulated shell |
