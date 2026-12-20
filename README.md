@@ -44,11 +44,19 @@ When an instructor gets something wrong on purpose, **TA Fixwell** posts a corre
 - Leaderboard, notifications, events, a custom error page and full **mobile support**.
 - **Read-only demo mode:** the "Try the demo" button logs visitors into a shared demo student. Row-level security refuses every write from that account.
 
-## Screenshot
+## Screenshots
 
-The login page of the private version, with its name and seal replaced by this demo's.
+Taken from the private version, with every real name, photo and logo replaced by this demo's fictional ones.
 
 ![Login page](docs/screenshots/login.png)
+
+| My courses | RISC-V lab | Terminal lab |
+|---|---|---|
+| ![My courses](docs/screenshots/courses.png) | ![RISC-V simulator lab](docs/screenshots/lab-riscv.png) | ![Terminal lab](docs/screenshots/lab-terminal.png) |
+
+| Mobile menu | Admin page (not for students) |
+|---|---|
+| ![Mobile menu](docs/screenshots/mobile.png) | ![Admin access denied](docs/screenshots/admin-access-denied.png) |
 
 ## Tech stack
 
