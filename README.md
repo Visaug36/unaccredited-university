@@ -44,22 +44,11 @@ When an instructor gets something wrong on purpose, **TA Fixwell** posts a corre
 - Leaderboard, notifications, events, a custom error page and full **mobile support**.
 - **Read-only demo mode:** the "Try the demo" button logs visitors into a shared demo student. Row-level security refuses every write from that account.
 
-## Screenshots
+## Screenshot
 
-Taken from the read-only demo account with fictional demo students.
+The login page of the private version, with its name and seal replaced by this demo's.
 
-
-| Login | Dashboard | Course page |
-|---|---|---|
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![Course](docs/screenshots/course.png) |
-
-| Quiz | SIS | Certificate |
-|---|---|---|
-| ![Quiz](docs/screenshots/quiz.png) | ![SIS](docs/screenshots/sis.png) | ![Certificate](docs/screenshots/certificate.png) |
-
-| Admin panel | Mobile |
-|---|---|
-| ![Admin](docs/screenshots/admin.png) | ![Mobile](docs/screenshots/mobile.png) |
+![Login page](docs/screenshots/login.png)
 
 ## Tech stack
 
@@ -102,7 +91,7 @@ scripts/             outline builder, SQL generators
 
 ## Run it locally (optional)
 
-There is no hosted copy of this demo; the screenshots above show it running. To run it yourself you need Node 20+ and a free Supabase project.
+There is no hosted copy of this demo. If you want to run it yourself, you need Node 20+ and a free Supabase project.
 
 ```bash
 git clone https://github.com/<you>/unaccredited-university.git
